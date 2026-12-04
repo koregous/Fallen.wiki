@@ -24,9 +24,9 @@ This wiki collects the form kits: what each form does, what it costs you, and wh
 | 8 | [Harpy](Harpy) | Aerial diver | Windborn | Bad indoors | Skyspear | Updraft / Gale / Skyfall | Planned |
 | 9 | [Raiju](Raiju) | Chain lightning vs groups | Static | Conductive (rain, water) | Lightning Rod | Static Field / Thunderstep / Tempest | Planned |
 | 10 | [Siren](Siren) | Lure, pull, turn enemies on each other | Undertow | Parched (slow cooldowns when dry) | Song Conch | Siren Call / Enthrall / Maelstrom | Planned |
-| 11 | [Angel](Angel) † | Judge and healer, team support | Grace | Luminous (seen from afar, -4 max health) | Halo Staff | Smite / Mercy / Heaven's Gate | Planned (needs all ten forms) |
+| 11 | [Seraph](Seraph) † | Judge and healer, team support | Grace | Luminous (seen from afar, -4 max health) | Halo Staff | Smite / Mercy / Heaven's Gate | Planned (needs all ten forms) |
 
-**Colors (chat and boss bar).** Colors in the plugin today (`Form.java`): Lycan red, Fiend dark purple, Frostling aqua, Wraith `0x7F8FA6`, Draugr `0x4F8A8B`, Hollow `0xC9B37E`, Ghoul `0x7FA02A`. Proposals †: Harpy `0xF2EBB8`, Raiju `0x1EA0FF`, Siren `0x1F6FE5`, Angel `0xFFC83D` (no color exists for them yet). You could also recolor the existing forms to match the sprites †: Lycan `0xB31B1B`, Fiend `0xE5391E`, Frostling `0xC8F6FF`, Wraith `0x8A1C2B`, Draugr `0xD1D1B8`, Hollow `0x8A8E96`. That is optional and is not what the plugin uses today.
+**Colors (chat and boss bar).** Colors in the plugin today (`Form.java`): Lycan red, Fiend dark purple, Frostling aqua, Wraith `0x7F8FA6`, Draugr `0x4F8A8B`, Hollow `0xC9B37E`, Ghoul `0x7FA02A`. Proposals †: Harpy `0xF2EBB8`, Raiju `0x1EA0FF`, Siren `0x1F6FE5`, Seraph `0xFFC83D` (no color exists for them yet). You could also recolor the existing forms to match the sprites †: Lycan `0xB31B1B`, Fiend `0xE5391E`, Frostling `0xC8F6FF`, Wraith `0x8A1C2B`, Draugr `0xD1D1B8`, Hollow `0x8A8E96`. That is optional and is not what the plugin uses today.
 
 ## More
 

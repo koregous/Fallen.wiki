@@ -1,10 +1,10 @@
-# Angel
+# Seraph
 
-> **Form id:** `angel` · **Status:** Planned (draft design, not in the plugin yet) · the 11th form, unlocked only by owning all ten others
+> **Form id:** `seraph` · **Status:** Planned (draft design, not in the plugin yet) · the 11th form, unlocked only by owning all ten others
 
-*Identity:* the judge and the healer. The only form built around other players: it marks the wicked, mends its allies and holds a line of light. Lowest raw damage in the roster, highest team value. *Dialog †:* “Angel: a judge and a healer. Smite the wicked, mend your friends. You shine, and everything can see you.”
+*Identity:* the judge and the healer. The only form built around other players: it marks the wicked, mends its allies and holds a line of light. Lowest raw damage in the roster, highest team value. *Dialog †:* “Seraph: a judge and a healer. Smite the wicked, mend your friends. You shine, and everything can see you.”
 
-**How you unlock it.** Angel is **not bought with Essence**. It sits in the Forms screen as a locked entry reading “Requires all ten forms” and opens the moment you own Lycan, Fiend, Frostling, Wraith, Draugr, Hollow, Ghoul, Harpy, Raiju and Siren. Becoming Angel in permanent mode still pays the top switch price (15 Essence). `/forms admin unlock <player> angel` still grants it for free.
+**How you unlock it.** Seraph is **not bought with Essence**. It sits in the Forms screen as a locked entry reading “Requires all ten forms” and opens the moment you own Lycan, Fiend, Frostling, Wraith, Draugr, Hollow, Ghoul, Harpy, Raiju and Siren. Becoming Seraph in permanent mode still pays the top switch price (15 Essence). `/forms admin unlock <player> seraph` still grants it for free.
 
 **Grace (passive).** Your hits and your light judge. A full-charge hit on a hostile applies **Judgement** to it for 6 s: a Judged enemy takes +10% damage from you, and **undead and Nether mobs take +25% instead**. You glow with a soft halo, and your healing is stronger on others than on yourself. *Price (Luminous):* hostile mobs notice you from 1.5x the usual range, you cannot be invisible (invisibility is cleansed), and you have -4 max health (2 hearts). *Tiers:* T1 Judgement lasts 8 s, +12%. T2 Halo Staff +2 damage. T3 Judgement +15%, lasts 10 s, and the price drops to -2 max health.
 
