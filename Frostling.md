@@ -2,21 +2,23 @@
 
 > **Form id:** `frostling` · **Status:** In the plugin
 
-*Identity:* freeze and slow, then burst whatever is slowed. *Dialog †:* “Frostling: slow them, then shatter them. Immune to bad effects in snow. Fire hurts more.”
+*Identity:* skate around, chill enemies until they freeze, then shatter them. *Dialog †:* "Frostling: chill and freeze, then shatter. Skate on snow and ice. Fire hurts more."
 
-**Frostborn (passive).** While it snows on you (cold biome, open sky) or you stand in your own Winter Storm: immune to every negative effect, existing ones cleansed. *Price:* every fire source deals 1.5x (set 2.0 in config for the harsher version). *Tiers:* T1 Frostblade hits apply Slowness I (2 s). T2 Frostblade +2 damage. T3 Slowness II, longer (3 s).
+**Frostborn (passive).** While it snows on you (cold biome, open sky) or you stand in your own Winter Storm: immune to every negative effect, existing ones cleansed (checked every 0.25 s). *Price:* every fire source (fire, lava, magma, blaze and ghast fire) deals 1.5x damage (set 2.0 in config for the harsh version). **Skater:** faster on snow, snow layers, ice and your own frost trail (speed boost by tier). Sprinting on the ground lays a frost trail (4 s, particles only, no blocks); enemies standing on it are slowed and get a Chill stack every second, so skating circles around a mob chills it. The boost is read before the trail is laid, so a straight sprint over bare ground is not boosted by its own trail.
 
-**Frostblade (slot 4).** 6 damage, 1.6 attack speed.
+**Frostblade (slot 4).** 6 damage, 1.6 attack speed. *Tiers:* T1 hits apply Slowness I. T2 +2 damage. T3 Slowness II, longer. Every **full-charge** hit adds a Chill stack.
 
-**1 Icedust.** Fangs of frost run 10 blocks along the ground, dealing 5 damage and applying Slowness I (3 s). Spends Frenzy for extra damage (only when a fang lands). Cooldown 7 s. *T1:* enemies hit are held in place for 0.8 s; cooldown 6 s. *2A:* fangs run 50% farther. *2B:* three fangs in a fan (20° apart). *T3:* second charge; cooldown 5 s.
+**Chill.** Stacks fade 4 s after the last one; at 4 stacks the enemy freezes for 1.6 s (bosses are only slowed, but can still be shattered). A thawed or shattered enemy cannot be chilled again for a few seconds. All numbers in `chill:` config section.
 
-**2 Glacial Pulse.** Root yourself 0.3 s, then pulse (radius 5): enemies without Slowness get it; enemies with Slowness take 8 burst damage and lose it. Cooldown 12 s. *T1:* radius 6.5, cooldown 10 s. *2A:* burst damage x1.5. *2B:* the pulse also freezes enemies in place for 1 s. *T3:* no root, each burst enemy refunds 1.5 s of cooldown (max 9 s); cooldown 8 s.
+**1 Icedust (Dust Burst).** Instant cone of frost dust, 5 blocks, 80 degrees: damage, Slowness I, a small push and 1 Chill stack (2 from tier 1). Cooldown 3 s. Needs line of sight. *2A:* 50% farther. *2B:* Hoarfrost, +1 stack on already chilled enemies.
 
-**3 Winter Storm (ultimate).** Needs full Frenzy, spends all (each stack adds 0.5 s). A storm (radius 6, 10 s) follows you, applies Slowness I to every enemy inside, and counts as snow for you. Cooldown 60 s. *T1:* 12 s, radius 7.5, cooldown 55 s. *2A:* enemies inside take 2 damage every second. *2B:* Slowness II inside. *T3:* longest storm (15 s) and shortest cooldown (45 s).
+**2 Cold Snap (shatter).** Pulse around you. **Frozen enemies shatter** for big burst damage; everything else takes light damage, a Chill stack and a slow. No root by default (`root-seconds`). *2A:* bigger shatter. *2B:* Creeping Frost, a shatter spreads 2 Chill stacks to enemies near it. *T3:* each shattered enemy refunds cooldown.
 
-**Frenzy.** Full-charge hits, kills, Pulse bursts. Frenzy adds damage to Icedust and Pulse.
+**3 Winter Storm (ultimate).** Needs full Frenzy, spends it all (each stack adds 0.5 s). A storm follows you, slows and chills every enemy inside, and counts as snow weather for you, so Frostborn immunity is on while it lasts.
 
-**Weak to:** fire, fast enemies that shrug off slow, being fought in warm biomes.
+**Frenzy.** Builds from full-charge hits, kills, freezing an enemy and shatters. Adds damage to Icedust and the shatter.
+
+**Weak to:** fire, being fought in warm biomes where the passive doesn't trigger.
 
 ---
 
