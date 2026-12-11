@@ -10,9 +10,9 @@
 
 **Chill.** Stacks fade 4 s after the last one; at 4 stacks the enemy freezes for 1.6 s (bosses are only slowed, but can still be shattered). A thawed or shattered enemy cannot be chilled again for a few seconds. All numbers in `chill:` config section.
 
-**1 Icedust (Dust Burst).** Instant cone of frost dust, 5 blocks, 80 degrees: damage, Slowness I, a small push and 1 Chill stack (2 from tier 1). Cooldown 3 s. Needs line of sight. *2A:* 50% farther. *2B:* Hoarfrost, +1 stack on already chilled enemies.
+**1 Icedust (Dust Burst).** Plant your feet for 0.3 s, then exhale a cone of frost dust, 6.5 blocks, 100 degrees: 8 damage (+50% on enemies that already have Slowness), Slowness II for 3 s, a small push and 1 Chill stack (2 from tier 1). Cooldown 6 s. Needs line of sight. *2A:* 50% farther. *2B:* Hoarfrost, +1 stack on already chilled enemies. *T3 Skate:* you slide forward while you cast instead of planting.
 
-**2 Cold Snap (shatter).** Pulse around you. **Frozen enemies shatter** for big burst damage; everything else takes light damage, a Chill stack and a slow. No root by default (`root-seconds`). *2A:* bigger shatter. *2B:* Creeping Frost, a shatter spreads 2 Chill stacks to enemies near it. *T3:* each shattered enemy refunds cooldown.
+**2 Cold Snap (shatter).** Gather the cold for 0.8 s (0.6 s from tier 1): you are slowed (Slowness III, the FOV pinch is the zoom-in feel), a ring closes in on you and enemies inside it are slowed harder as the pulse nears. More than 6 damage taken while gathering fizzles it (half the cooldown back). In snow the ring is 25% bigger. Then the pulse: **frozen enemies shatter** for big burst damage; everything else takes light damage, a Chill stack and a slow. The cooldown starts at the pulse. *2A:* bigger shatter. *2B:* Creeping Frost, a shatter spreads 2 Chill stacks to enemies near it. *T3:* each shattered enemy refunds cooldown.
 
 **3 Winter Storm (ultimate).** Needs full Frenzy, spends it all (each stack adds 0.5 s). A storm follows you, slows and chills every enemy inside, and counts as snow weather for you, so Frostborn immunity is on while it lasts.
 
